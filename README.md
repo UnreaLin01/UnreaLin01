@@ -56,16 +56,16 @@ Some of my proudest creations, crafted with passion and precision🔥.
     <summary><b>&nbsp Formula EV Powertrain Systems</b></summary>
     <p align="left"></p>
     <p align="left">
-        <img src="https://hackmd.io/_uploads/S10oCHcKyl.png" width="100%" alt="Image 1">
-        <i>⮑ 4-Layer PCB Layout of Electronic Control Unit (ECU)</i>
+        <a href="https://youtu.be/2GLjZ8ZKLpY"><img src="https://hackmd.io/_uploads/S10oCHcKyl.png" width="100%" alt="Image 1"></a>
+        <i>⮑ 4-Layer PCB Layout of <a href="https://youtu.be/2GLjZ8ZKLpY">Electronic Control Unit (ECU)</a></i>
     </p>
     <p align="left">
-        <img src="https://hackmd.io/_uploads/r1sk6r5Kyl.png" width="52.4%" alt="Image 1"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1%"><img src="https://hackmd.io/_uploads/rkuxq82WMg.jpg" width="46.6%" alt="Image 2">
-        <i>⮑ 4-Layer PCB Layout and Manufactured Board of Power Control Unit (PCU)</i>
+        <a href="https://youtu.be/eZlbr5aMFZM"><img src="https://hackmd.io/_uploads/r1sk6r5Kyl.png" width="52.4%" alt="Image 1"></a><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1%"><a href="https://youtu.be/eZlbr5aMFZM"><img src="https://hackmd.io/_uploads/rkuxq82WMg.jpg" width="46.6%" alt="Image 2"></a>
+        <i>⮑ 4-Layer PCB Layout and Manufactured Board of <a href="https://youtu.be/eZlbr5aMFZM">Power Control Unit (PCU)</a></i>
     </p>
     <p align="left">
-        <img src="https://hackmd.io/_uploads/SJlVW_n-fe.jpg" width="50.3%" alt="Image 1"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1%"><img src="https://hackmd.io/_uploads/Bko42H5F1g.png" width="48.7%" alt="Image 2">
-        <i>⮑ Manufactured Board and 4-Layer PCB Layout of Safety Unit (SU)</i>
+        <a href="https://youtu.be/Bm9weovCbWQ"><img src="https://hackmd.io/_uploads/SJlVW_n-fe.jpg" width="50.3%" alt="Image 1"></a><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1%"><a href="https://youtu.be/Bm9weovCbWQ"><img src="https://hackmd.io/_uploads/Bko42H5F1g.png" width="48.7%" alt="Image 2"></a>
+        <i>⮑ Manufactured Board and 4-Layer PCB Layout of <a href="https://youtu.be/Bm9weovCbWQ">Safety Unit (SU)</a></i>
     </p>
     <blockquote>
         <b>2021 - 2024 @ Taipei Tech Racing</b><br>
